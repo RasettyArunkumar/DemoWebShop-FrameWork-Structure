@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" parallel="tests" >
+	<test thread-count="5" name="Test" >
+	<parameter name="" value=""></parameter>
+	<groups>
+	<run>
+	<include name="smoke"/>
+	</run>
+	</groups>
+		<classes>
+			<class name="batch2_Execution.C1" />
+			<class name="batch2_Execution.C2" />
+			<class name="batch2_Execution.C3" />
+		</classes>
+	</test> <!--
+	Test -->
+</suite> <!--
+Suite -->

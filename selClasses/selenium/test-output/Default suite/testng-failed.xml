@@ -3,11 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="iretryAnalyzer.Test1">
+      <class name="testNG_Practice.FB_Login">
         <methods>
-          <include name="testMethod"/>
+          <include name="openBrowser"/>
+          <include name="loginTest"/>
+          <include name="closeBrowser"/>
         </methods>
-      </class> <!-- iretryAnalyzer.Test1 -->
+      </class> <!-- testNG_Practice.FB_Login -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

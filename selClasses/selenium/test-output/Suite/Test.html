@@ -55,168 +55,18 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>3/3/3</td>
+<td>Tests passed/Failed/Skipped:</td><td>4/0/0</td>
 </tr><tr>
-<td>Started on:</td><td>Mon Nov 24 14:21:57 IST 2025</td>
+<td>Started on:</td><td>Thu Dec 04 20:47:23 IST 2025</td>
 </tr>
-<tr><td>Total time:</td><td>21 seconds (21966 ms)</td>
+<tr><td>Total time:</td><td>0 seconds (73 ms)</td>
 </tr><tr>
-<td>Included groups:</td><td></td>
+<td>Included groups:</td><td>smoke_retest regression retesting </td>
 </tr><tr>
 <td>Excluded groups:</td><td></td>
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
-<table width='100%' border='1' class='invocation-failed'>
-<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
-<tr><td><b>Test method</b></td>
-<td><b>Attribute(s)</b></td>
-<td width="30%"><b>Exception</b></td>
-<td width="10%"><b>Time (seconds)</b></td>
-<td><b>Instance</b></td>
-</tr>
-<tr>
-<td title='listners_suite_file.C2.m4()'><b>m4</b><br>Test class: listners_suite_file.C2<br/>
-<a href="#Output-1509713998" onClick='toggleBox("Output-1509713998", this, "Show output", "Hide output");'>Show output</a>
-
-<a href="#Output-1509713998" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-1509713998">
-m4 has been failed and taken screenshot
-<br/>
-</div>
-</td>
-<td><div><pre>java.lang.AssertionError: null
-	at listners_suite_file.C2.m4(C2.java:11)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
-... Removed 27 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1509713998", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1509713998'><pre>java.lang.AssertionError: null
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.fail(Assert.java:116)
-	at listners_suite_file.C2.m4(C2.java:11)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
-	at org.testng.TestRunner.privateRun(TestRunner.java:741)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</pre></div></td>
-<td>0</td>
-<td>listners_suite_file.C2@3bd82cf5</td></tr>
-<tr>
-<td title='listners_suite_file.C1.m1()'><b>m1</b><br>Test class: listners_suite_file.C1<br/>
-<a href="#Output-1365575811" onClick='toggleBox("Output-1365575811", this, "Show output", "Hide output");'>Show output</a>
-
-<a href="#Output-1365575811" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-1365575811">
-m1 has been failed and taken screenshot
-<br/>
-</div>
-</td>
-<td><div><pre>java.lang.AssertionError: null
-	at listners_suite_file.C1.m1(C1.java:15)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
-... Removed 27 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1365575811", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1365575811'><pre>java.lang.AssertionError: null
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.fail(Assert.java:116)
-	at listners_suite_file.C1.m1(C1.java:15)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
-	at org.testng.TestRunner.privateRun(TestRunner.java:741)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</pre></div></td>
-<td>0</td>
-<td>listners_suite_file.C1@544fa968</td></tr>
-<tr>
-<td title='listners_suite_file.C3.m7()'><b>m7</b><br>Test class: listners_suite_file.C3<br/>
-<a href="#Output-403598020" onClick='toggleBox("Output-403598020", this, "Show output", "Hide output");'>Show output</a>
-
-<a href="#Output-403598020" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-403598020">
-m7 has been failed and taken screenshot
-<br/>
-</div>
-</td>
-<td><div><pre>java.lang.AssertionError: null
-	at listners_suite_file.C3.m7(C3.java:11)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
-... Removed 27 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace403598020", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace403598020'><pre>java.lang.AssertionError: null
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.fail(Assert.java:116)
-	at listners_suite_file.C3.m7(C3.java:11)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
-	at org.testng.TestRunner.privateRun(TestRunner.java:741)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</pre></div></td>
-<td>0</td>
-<td>listners_suite_file.C3@7817fd62</td></tr>
-</table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
@@ -226,170 +76,53 @@ m7 has been failed and taken screenshot
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='listners_suite_file.C3.m9()'><b>m9</b><br>Test class: listners_suite_file.C3<br/>
-<a href="#Output-908722588" onClick='toggleBox("Output-908722588", this, "Show output", "Hide output");'>Show output</a>
+<td title='testNG_Practice.Grouping_Concepts.test2()'><b>test2</b><br>Test class: testNG_Practice.Grouping_Concepts<br/>
+<a href="#Output-854487022" onClick='toggleBox("Output-854487022", this, "Show output", "Hide output");'>Show output</a>
 
-<a href="#Output-908722588" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-908722588">
-m9 method from c3<br/>
-m9 has been passed
-<br/>
+<a href="#Output-854487022" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-854487022">
+this is regression<br/>
 </div>
 </td>
 <td></td>
 <td>0</td>
-<td>listners_suite_file.C3@7817fd62</td></tr>
+<td>testNG_Practice.Grouping_Concepts@7e6f74c</td></tr>
 <tr>
-<td title='listners_suite_file.C2.m6()'><b>m6</b><br>Test class: listners_suite_file.C2<br/>
-<a href="#Output-1109752797" onClick='toggleBox("Output-1109752797", this, "Show output", "Hide output");'>Show output</a>
+<td title='testNG_Practice.Grouping_Concepts.test5()'><b>test5</b><br>Test class: testNG_Practice.Grouping_Concepts<br/>
+<a href="#Output-550302731" onClick='toggleBox("Output-550302731", this, "Show output", "Hide output");'>Show output</a>
 
-<a href="#Output-1109752797" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-1109752797">
-m6 method from c2<br/>
-m6 has been passed
-<br/>
+<a href="#Output-550302731" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-550302731">
+this is smoke,regression<br/>
 </div>
 </td>
 <td></td>
 <td>0</td>
-<td>listners_suite_file.C2@3bd82cf5</td></tr>
+<td>testNG_Practice.Grouping_Concepts@7e6f74c</td></tr>
 <tr>
-<td title='listners_suite_file.C1.m3()'><b>m3</b><br>Test class: listners_suite_file.C1<br/>
-<a href="#Output-85121323" onClick='toggleBox("Output-85121323", this, "Show output", "Hide output");'>Show output</a>
+<td title='testNG_Practice.Grouping_Concepts.test6()'><b>test6</b><br>Test class: testNG_Practice.Grouping_Concepts<br/>
+<a href="#Output-800281454" onClick='toggleBox("Output-800281454", this, "Show output", "Hide output");'>Show output</a>
 
-<a href="#Output-85121323" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-85121323">
-m3 method from c1<br/>
-m3 has been passed
-<br/>
+<a href="#Output-800281454" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-800281454">
+this is retesting<br/>
 </div>
 </td>
 <td></td>
 <td>0</td>
-<td>listners_suite_file.C1@544fa968</td></tr>
-</table><p>
-<table width='100%' border='1' class='invocation-skipped'>
-<tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
-<tr><td><b>Test method</b></td>
-<td><b>Attribute(s)</b></td>
-<td width="30%"><b>Exception</b></td>
-<td width="10%"><b>Time (seconds)</b></td>
-<td><b>Instance</b></td>
-</tr>
+<td>testNG_Practice.Grouping_Concepts@7e6f74c</td></tr>
 <tr>
-<td title='listners_suite_file.C1.m2()'><b>m2</b><br>Test class: listners_suite_file.C1<br/>
-<a href="#Output-1370495328" onClick='toggleBox("Output-1370495328", this, "Show output", "Hide output");'>Show output</a>
+<td title='testNG_Practice.Grouping_Concepts.test8()'><b>test8</b><br>Test class: testNG_Practice.Grouping_Concepts<br/>
+<a href="#Output-379478400" onClick='toggleBox("Output-379478400", this, "Show output", "Hide output");'>Show output</a>
 
-<a href="#Output-1370495328" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-1370495328">
-m2 has been skipped 
-<br/>
+<a href="#Output-379478400" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-379478400">
+this is smoke,retesting<br/>
 </div>
 </td>
-<td><div><pre>java.lang.Throwable: Method listners_suite_file.C1.m2() on instance listners_suite_file.C1@544fa968 depends on not successfully finished methods 
-[listners_suite_file.C1.m1() on instance listners_suite_file.C1@544fa968]
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
-... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1370495328", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1370495328'><pre>java.lang.Throwable: Method listners_suite_file.C1.m2() on instance listners_suite_file.C1@544fa968 depends on not successfully finished methods 
-[listners_suite_file.C1.m1() on instance listners_suite_file.C1@544fa968]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
-	at org.testng.TestRunner.privateRun(TestRunner.java:741)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</pre></div></td>
+<td></td>
 <td>0</td>
-<td>listners_suite_file.C1@544fa968</td></tr>
-<tr>
-<td title='listners_suite_file.C2.m5()'><b>m5</b><br>Test class: listners_suite_file.C2<br/>
-<a href="#Output-502891368" onClick='toggleBox("Output-502891368", this, "Show output", "Hide output");'>Show output</a>
-
-<a href="#Output-502891368" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-502891368">
-m5 has been skipped 
-<br/>
-</div>
-</td>
-<td><div><pre>java.lang.Throwable: Method listners_suite_file.C2.m5() on instance listners_suite_file.C2@3bd82cf5 depends on not successfully finished methods 
-[listners_suite_file.C2.m4() on instance listners_suite_file.C2@3bd82cf5]
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
-... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace502891368", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace502891368'><pre>java.lang.Throwable: Method listners_suite_file.C2.m5() on instance listners_suite_file.C2@3bd82cf5 depends on not successfully finished methods 
-[listners_suite_file.C2.m4() on instance listners_suite_file.C2@3bd82cf5]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
-	at org.testng.TestRunner.privateRun(TestRunner.java:741)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</pre></div></td>
-<td>0</td>
-<td>listners_suite_file.C2@3bd82cf5</td></tr>
-<tr>
-<td title='listners_suite_file.C3.m8()'><b>m8</b><br>Test class: listners_suite_file.C3<br/>
-<a href="#Output-827035437" onClick='toggleBox("Output-827035437", this, "Show output", "Hide output");'>Show output</a>
-
-<a href="#Output-827035437" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-827035437">
-m8 has been skipped 
-<br/>
-</div>
-</td>
-<td><div><pre>java.lang.Throwable: Method listners_suite_file.C3.m8() on instance listners_suite_file.C3@7817fd62 depends on not successfully finished methods 
-[listners_suite_file.C3.m7() on instance listners_suite_file.C3@7817fd62]
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
-... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace827035437", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace827035437'><pre>java.lang.Throwable: Method listners_suite_file.C3.m8() on instance listners_suite_file.C3@7817fd62 depends on not successfully finished methods 
-[listners_suite_file.C3.m7() on instance listners_suite_file.C3@7817fd62]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
-	at org.testng.TestRunner.privateRun(TestRunner.java:741)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</pre></div></td>
-<td>0</td>
-<td>listners_suite_file.C3@7817fd62</td></tr>
+<td>testNG_Practice.Grouping_Concepts@7e6f74c</td></tr>
 </table><p>
 </body>
 </html>
